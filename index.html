@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Um jogo educativo com decisões inspiradas em situações do dia a dia."
+    />
+    <title>Desafio do Dia</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="cabecalho">
+        <p class="etiqueta">Aprenda tomando decisões</p>
+        <h1>Desafio do Dia</h1>
+        <p>
+          Enfrente situações da vida real e descubra como cada escolha afeta
+          seu dia.
+        </p>
+      </header>
+
+      <section class="placar" aria-label="Seu estado atual">
+        <article>
+          <span aria-hidden="true">💰</span>
+          <div>
+            <small>Dinheiro</small>
+            <strong id="dinheiro">50</strong>
+          </div>
+        </article>
+        <article>
+          <span aria-hidden="true">❤️</span>
+          <div>
+            <small>Saúde</small>
+            <strong id="saude">50</strong>
+          </div>
+        </article>
+        <article>
+          <span aria-hidden="true">😊</span>
+          <div>
+            <small>Humor</small>
+            <strong id="humor">50</strong>
+          </div>
+        </article>
+      </section>
+
+      <section class="progresso" aria-label="Progresso do jogo">
+        <div>
+          <span>Desafio <strong id="numero-desafio">1</strong> de 5</span>
+          <span id="porcentagem">20%</span>
+        </div>
+        <div
+          class="barra"
+          role="progressbar"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="20"
+        >
+          <span id="barra-progresso"></span>
+        </div>
+      </section>
+
+      <section id="cartao-desafio" class="cartao" aria-live="polite">
+        <span id="categoria" class="categoria"></span>
+        <h2 id="titulo"></h2>
+        <p id="situacao"></p>
+        <div id="opcoes" class="opcoes"></div>
+      </section>
+
+      <section id="feedback" class="feedback escondido" aria-live="polite">
+        <h2 id="feedback-titulo"></h2>
+        <p id="feedback-texto"></p>
+        <button id="proximo" class="botao-principal" type="button">
+          Próximo desafio
+        </button>
+      </section>
+
+      <section id="resultado" class="resultado escondido" aria-live="polite">
+        <span class="trofeu" aria-hidden="true">🏆</span>
+        <h2>Dia concluído!</h2>
+        <p id="mensagem-final"></p>
+        <div id="placar-final" class="placar-final"></div>
+        <button id="reiniciar" class="botao-principal" type="button">
+          Jogar novamente
+        </button>
+      </section>
+    </main>
+
+    <footer>
+      Projeto educativo para praticar HTML, CSS, JavaScript e decisões do
+      cotidiano.
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
